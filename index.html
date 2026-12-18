@@ -51,7 +51,8 @@ h1 em{display:block;font-size:.56em;margin-top:8px;color:var(--neon)}
 .lead{font-size:clamp(18px,1.6vw,21px);max-width:540px;margin-top:22px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .disco{position:relative;aspect-ratio:1/1;max-width:min(520px,calc(100svh - 150px));width:100%;margin-left:auto}
-.vinil{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle at 50% 50%,#0b0912 0 2px,#1b1726 2px 4px);box-shadow:0 30px 70px rgba(0,0,0,.55);animation:gira 18s linear infinite}
+.vinil{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 8%,rgba(255,255,255,.22) 12%,transparent 20%,transparent 55%,rgba(255,255,255,.16) 60%,transparent 68%),repeating-radial-gradient(circle at 50% 50%,#17131f 0 2px,#3b3452 2px 3px,#17131f 3px 5px);border:4px solid #4a4260;box-shadow:0 0 0 2px rgba(255,212,59,.35),0 0 60px rgba(255,79,154,.35),0 30px 70px rgba(0,0,0,.55);animation:gira 18s linear infinite}
+.vinil::before{content:"";position:absolute;inset:47.5%;border-radius:50%;background:#120F1C;z-index:2}
 .vinil::after{content:"";position:absolute;inset:44%;border-radius:50%;background:var(--neon)}
 .capa{position:absolute;left:-6%;top:10%;width:72%;aspect-ratio:1/1;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55);border:4px solid #fff}
 .capa img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
@@ -69,10 +70,12 @@ h1 em{display:block;font-size:.56em;margin-top:8px;color:var(--neon)}
 /* faixas */
 .faixas{background:var(--noite2)}
 .trilhas{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
-.tr{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--linha);border-radius:18px;padding:20px;transition:transform .15s}
+.tr{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--linha);border-radius:18px;padding:20px;transition:transform .15s}
 .tr:hover{transform:translateY(-3px)}
-.tr .lado{width:92px;height:92px;border-radius:50%;background:repeating-radial-gradient(circle,#0b0912 0 2px,#221c33 2px 4px);display:grid;place-content:center;position:relative}
-.tr .lado::after{content:"";position:absolute;inset:34%;border-radius:50%;background:var(--c)}
+.tr .capa-f{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:9/16;border:3px solid var(--c)}
+.tr .capa-f img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.tr:hover .capa-f img{transform:scale(1.05)}
+.tr .capa-f::after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:rgba(18,15,28,.75);color:#fff;display:grid;place-content:center;font-size:20px;border:2px solid #fff}
 .tr .k{color:var(--c)}
 .tr h3{font-family:Anton,sans-serif;font-weight:400;font-size:30px;text-transform:uppercase;line-height:1;margin-top:6px}
 .tr p{margin-top:8px;font-size:16px;color:#fff}
@@ -104,7 +107,7 @@ h1 em{display:block;font-size:.56em;margin-top:8px;color:var(--neon)}
 .contato .f img{width:100%;aspect-ratio:1/0.9;object-fit:cover;object-position:center 30%;border-radius:20px;border:4px solid #fff}
 .dados{margin-top:22px;display:grid;gap:8px;font-size:17px}
 .dados a{font-weight:700}
-.bis{position:relative;aspect-ratio:1/1;max-width:420px;width:100%;margin-left:auto}.bis .vinil::after{inset:36%;background:var(--rosa)}.rot{position:absolute;inset:36%;display:grid;place-content:center;text-align:center;font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(16px,2vw,24px);line-height:1;color:#fff}
+.bis{position:relative;aspect-ratio:1/1;max-width:420px;width:100%;margin-left:auto}.bis .vinil::after{inset:36%;background:var(--rosa)}.bis .vinil::before{display:none}.rot{position:absolute;inset:36%;display:grid;place-content:center;text-align:center;font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(16px,2vw,24px);line-height:1;color:#fff}
 @media (min-width:901px) and (max-height:760px){.tela{padding:28px 0}h2{font-size:clamp(34px,4.4vw,56px)}.lead{margin-top:14px}.cta{margin-top:20px}.mgrid{margin-top:22px}.trilhas{margin-top:20px}}
 @media (max-width:900px){.bis{max-width:300px;margin:0 auto}}
 footer{padding:22px 0;font-size:14px;border-top:1px solid var(--linha)}
@@ -117,7 +120,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  .trilhas{grid-template-columns:1fr}
  .mgrid{grid-template-columns:1fr 1fr}
 }
-@media (max-width:560px){.mgrid,.nums{grid-template-columns:1fr}.top .btn{display:none}.tr{grid-template-columns:1fr}.tr .lado{width:64px;height:64px}}
+@media (max-width:560px){.mgrid,.nums{grid-template-columns:1fr}.top .btn{display:none}.tr{grid-template-columns:110px 1fr;gap:14px;padding:14px}.tr h3{font-size:24px}}
 </style>
 </head>
 <body>
@@ -162,11 +165,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <h2>As faixas <em>que já tocaram</em></h2>
   <div class="trilhas">
     <a class="tr" style="--c:var(--ciano)" href="https://www.instagram.com/reel/C7cWJBTO3yv/" target="_blank" rel="noopener">
-      <div class="lado"></div>
+      <div class="capa-f"><img src="faixa-billie.webp" alt="Capa do reel Receita com Refrão: Billie Eilish, bifum com cogumelos" loading="lazy"></div>
       <div><span class="k">Faixa 1 · maio de 2024</span><h3>"Lunch"</h3><p>Billie Eilish virou bifum com cogumelos e abóbora, um almoço asiático para dividir.</p><span class="play">▶ Ver no Instagram</span></div>
     </a>
     <a class="tr" style="--c:var(--rosa)" href="https://www.instagram.com/reel/DMAqIDwO0z3/" target="_blank" rel="noopener">
-      <div class="lado"></div>
+      <div class="capa-f"><img src="faixa-ritalee.webp" alt="Capa do reel Receita com Refrão: Rita Lee, macarrão com linguiça e pimentão" loading="lazy"></div>
       <div><span class="k">Faixa 2 · julho de 2025</span><h3>"Macarrão com Linguiça e Pimentão"</h3><p>A canção da Rita Lee virou o prato do título, com a receita completa na legenda.</p><span class="play">▶ Ver no Instagram</span></div>
     </a>
   </div>

@@ -120,14 +120,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  .trilhas{grid-template-columns:1fr}
  .mgrid{grid-template-columns:1fr 1fr}
 }
-@media (max-width:560px){.mgrid,.nums{grid-template-columns:1fr}.top .btn{display:none}.tr{grid-template-columns:110px 1fr;gap:14px;padding:14px}.tr h3{font-size:24px}}
+.top .sm{display:none}.nb{display:block;text-decoration:none;color:inherit}
+@media (max-width:560px){
+ .mgrid{grid-template-columns:1fr}
+ .top .lg{display:none}.top .sm{display:inline}.top .btn{min-height:36px;padding:0 14px;font-size:13px}
+ .tr{grid-template-columns:96px 1fr;gap:12px;padding:12px}.tr h3{font-size:22px}
+ .tela{padding:34px 0}
+ .hero .wrap{gap:18px}
+ .disco{max-width:240px;margin:0 auto}
+ .faixa{font-size:11px}
+ .cta{gap:8px}.cta .btn{flex:1;justify-content:center;white-space:nowrap;padding:0 12px;font-size:15px}
+ .lista{gap:8px}.it{padding:10px 12px}.it span{display:none}.it .n{font-size:26px}
+ .nums{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}.nb{padding:12px 10px}.nb b{font-size:24px}.nb span{font-size:12px;line-height:1.3;display:block}
+ .publico .f{display:none}
+ .bis{display:none}
+}
 </style>
 </head>
 <body>
 
 <header class="top"><div class="wrap">
   <a class="logo" href="#topo">Receita com <span>Refrão</span></a>
-  <a class="btn cheio" href="#contato">Quero patrocinar uma faixa</a>
+  <a class="btn cheio" href="#contato"><span class="lg">Quero patrocinar uma faixa</span><span class="sm">Patrocinar</span></a>
 </div></header>
 
 <section class="tela hero" id="topo"><div class="wrap">
@@ -182,9 +196,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <h2>Quem cozinha <em>ouvindo música</em></h2>
     <p class="sub">Público millennial, de cultura pop e comida acessível. A Gi é desse universo: vai a shows, monta playlist e cozinha com o que tem no mercado.</p>
     <div class="nums">
-      <div class="nb"><b>1,07 mi</b><span>inscritos no YouTube</span></div>
-      <div class="nb"><b>198 mil</b><span>seguidores no Instagram</span></div>
-      <div class="nb"><b>85,6 mil</b><span>curtidas no TikTok</span></div>
+      <a class="nb" href="https://www.youtube.com/@receitasdeminuto" target="_blank" rel="noopener"><b>1,07 mi</b><span>inscritos no YouTube ↗</span></a>
+      <a class="nb" href="https://www.instagram.com/receitasdeminuto/" target="_blank" rel="noopener"><b>198 mil</b><span>seguidores no Instagram ↗</span></a>
+      <a class="nb" href="https://www.tiktok.com/@receitasdeminuto" target="_blank" rel="noopener"><b>85,6 mil</b><span>curtidas no TikTok ↗</span></a>
     </div>
     <div class="chips"><span>Cultura pop</span><span>Música</span><span>Comida acessível</span><span>Entretenimento</span></div>
   </div>
